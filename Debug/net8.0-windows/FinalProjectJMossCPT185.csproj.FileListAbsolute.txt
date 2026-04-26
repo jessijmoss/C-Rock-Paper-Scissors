@@ -1,0 +1,17 @@
+C:\Users\jessj\source\repos\FinalProjectJMossCPT185\bin\Debug\net8.0-windows\FinalProjectJMossCPT185.exe
+C:\Users\jessj\source\repos\FinalProjectJMossCPT185\bin\Debug\net8.0-windows\FinalProjectJMossCPT185.deps.json
+C:\Users\jessj\source\repos\FinalProjectJMossCPT185\bin\Debug\net8.0-windows\FinalProjectJMossCPT185.runtimeconfig.json
+C:\Users\jessj\source\repos\FinalProjectJMossCPT185\bin\Debug\net8.0-windows\FinalProjectJMossCPT185.dll
+C:\Users\jessj\source\repos\FinalProjectJMossCPT185\bin\Debug\net8.0-windows\FinalProjectJMossCPT185.pdb
+C:\Users\jessj\source\repos\FinalProjectJMossCPT185\obj\Debug\net8.0-windows\FinalProjectJMossCPT185.Form1.resources
+C:\Users\jessj\source\repos\FinalProjectJMossCPT185\obj\Debug\net8.0-windows\FinalProjectJMossCPT185.Properties.Resources.resources
+C:\Users\jessj\source\repos\FinalProjectJMossCPT185\obj\Debug\net8.0-windows\FinalProjectJMossCPT185.csproj.GenerateResource.cache
+C:\Users\jessj\source\repos\FinalProjectJMossCPT185\obj\Debug\net8.0-windows\FinalProjectJMossCPT185.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jessj\source\repos\FinalProjectJMossCPT185\obj\Debug\net8.0-windows\FinalProjectJMossCPT185.AssemblyInfoInputs.cache
+C:\Users\jessj\source\repos\FinalProjectJMossCPT185\obj\Debug\net8.0-windows\FinalProjectJMossCPT185.AssemblyInfo.cs
+C:\Users\jessj\source\repos\FinalProjectJMossCPT185\obj\Debug\net8.0-windows\FinalProjectJMossCPT185.csproj.CoreCompileInputs.cache
+C:\Users\jessj\source\repos\FinalProjectJMossCPT185\obj\Debug\net8.0-windows\FinalProjectJMossCPT185.dll
+C:\Users\jessj\source\repos\FinalProjectJMossCPT185\obj\Debug\net8.0-windows\refint\FinalProjectJMossCPT185.dll
+C:\Users\jessj\source\repos\FinalProjectJMossCPT185\obj\Debug\net8.0-windows\FinalProjectJMossCPT185.pdb
+C:\Users\jessj\source\repos\FinalProjectJMossCPT185\obj\Debug\net8.0-windows\FinalProjectJMossCPT185.genruntimeconfig.cache
+C:\Users\jessj\source\repos\FinalProjectJMossCPT185\obj\Debug\net8.0-windows\ref\FinalProjectJMossCPT185.dll
